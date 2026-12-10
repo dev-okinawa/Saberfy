@@ -2,6 +2,8 @@
 
 Search and import tracks from BeatSaver into Beat Saber — with Spotify integration.
 
+<img width="1294" height="898" alt="saberfy" src="https://github.com/user-attachments/assets/a3b32ec3-a305-4971-b07c-5c65577045ab" />
+
 > **Status:** Work in progress
 
 ## Features
